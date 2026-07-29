@@ -1,0 +1,30 @@
+# macOS / Finder
+.DS_Store
+
+# Xcode user state and build products
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+*.xcresult
+*.dSYM
+
+# Locally packaged GitHub Release assets
+dist/
+
+# CDM output and interrupted temporary files
+*.img
+*.cue
+*.iso
+*.bin
+*.wav
+*.sub
+*.subq
+*.c2
+*.cdm.json
+*.errors.txt
+*.partial
+*.backup
+

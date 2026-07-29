@@ -1,0 +1,385 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000000000000000000001 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000001 /* main.swift */; };
+		A00000000000000000000002 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000002 /* AppDelegate.swift */; };
+		A00000000000000000000003 /* ApplicationCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000003 /* ApplicationCoordinator.swift */; };
+		A00000000000000000000004 /* Domain.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000004 /* Domain.swift */; };
+		A00000000000000000000005 /* TOCParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000005 /* TOCParser.swift */; };
+		A00000000000000000000006 /* SystemOpticalDriveTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000006 /* SystemOpticalDriveTransport.swift */; };
+		A00000000000000000000007 /* DiscImager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000007 /* DiscImager.swift */; };
+		A00000000000000000000008 /* LogStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000008 /* LogStore.swift */; };
+		A00000000000000000000009 /* MainWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000009 /* MainWindowController.swift */; };
+		A0000000000000000000000A /* AuxiliaryWindowControllers.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000A /* AuxiliaryWindowControllers.swift */; };
+		A0000000000000000000000B /* ProgressSheetController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000B /* ProgressSheetController.swift */; };
+		A00000000000000000000040 /* ReadSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000040 /* ReadSettings.swift */; };
+		A00000000000000000000041 /* TrackExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000041 /* TrackExtractor.swift */; };
+		A00000000000000000000042 /* TOCExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000042 /* TOCExporter.swift */; };
+		A00000000000000000000043 /* ReadFeatureControllers.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000043 /* ReadFeatureControllers.swift */; };
+		A00000000000000000000044 /* BurnDomain.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000044 /* BurnDomain.swift */; };
+		A00000000000000000000045 /* BurnSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000045 /* BurnSettings.swift */; };
+		A00000000000000000000046 /* SystemDiscBurningTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000046 /* SystemDiscBurningTransport.swift */; };
+		A00000000000000000000047 /* BurnFeatureControllers.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000047 /* BurnFeatureControllers.swift */; };
+		A00000000000000000000048 /* CDMForMac.icns in Resources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000048 /* CDMForMac.icns */; };
+		A00000000000000000000049 /* ISOImageBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000049 /* ISOImageBuilder.swift */; };
+		A0000000000000000000004A /* MasteringWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000004A /* MasteringWindowController.swift */; };
+		A0000000000000000000004B /* DriveInspection.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000004B /* DriveInspection.swift */; };
+		A0000000000000000000004C /* DriveInfoWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000004C /* DriveInfoWindowController.swift */; };
+		A0000000000000000000004D /* DiscMetadataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000004D /* DiscMetadataService.swift */; };
+		A0000000000000000000004E /* DiscMetadataWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000004E /* DiscMetadataWindowController.swift */; };
+		A0000000000000000000004F /* CDMIOKitCD.c in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000004F /* CDMIOKitCD.c */; };
+		A00000000000000000000052 /* MMCTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000052 /* MMCTransport.swift */; };
+		A00000000000000000000053 /* SubQAnalysis.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000053 /* SubQAnalysis.swift */; };
+		A00000000000000000000054 /* AdvancedDiscImager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000054 /* AdvancedDiscImager.swift */; };
+		A00000000000000000000055 /* AudioMastering.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000055 /* AudioMastering.swift */; };
+		A00000000000000000000056 /* CDMDiscRecordingBridge.m in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000056 /* CDMDiscRecordingBridge.m */; };
+		A0000000000000000000000C /* Acknowledgements.txt in Resources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000C /* Acknowledgements.txt */; };
+		A0000000000000000000000D /* CreateImage.bmp in Resources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000030 /* CreateImage.bmp */; };
+		A0000000000000000000000E /* WriteImage.bmp in Resources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000031 /* WriteImage.bmp */; };
+		A0000000000000000000000F /* Duplicate.bmp in Resources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000032 /* Duplicate.bmp */; };
+		A00000000000000000000010 /* Recognize.bmp in Resources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000033 /* Recognize.bmp */; };
+		A00000000000000000000011 /* ReadTrack.bmp in Resources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000034 /* ReadTrack.bmp */; };
+		A00000000000000000000012 /* Mastering.bmp in Resources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000035 /* Mastering.bmp */; };
+		A00000000000000000000013 /* SubQ.bmp in Resources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000036 /* SubQ.bmp */; };
+		A00000000000000000000014 /* Exit.bmp in Resources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000037 /* Exit.bmp */; };
+		A00000000000000000000020 /* DiscRecording.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B00000000000000000000020 /* DiscRecording.framework */; };
+		A00000000000000000000021 /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B00000000000000000000021 /* IOKit.framework */; };
+		A00000000000000000000101 /* DomainAndTOCTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000101 /* DomainAndTOCTests.swift */; };
+		A00000000000000000000102 /* DiscImagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000102 /* DiscImagerTests.swift */; };
+		A00000000000000000000103 /* HardwareIntegrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000103 /* HardwareIntegrationTests.swift */; };
+		A00000000000000000000104 /* ReadFeaturesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000104 /* ReadFeaturesTests.swift */; };
+		A00000000000000000000105 /* BurnDomainTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000105 /* BurnDomainTests.swift */; };
+		A00000000000000000000106 /* MasteringAndInspectionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000106 /* MasteringAndInspectionTests.swift */; };
+		A00000000000000000000107 /* AdvancedReadTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000107 /* AdvancedReadTests.swift */; };
+		A00000000000000000000108 /* AdvancedBurnAndMasteringTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000108 /* AdvancedBurnAndMasteringTests.swift */; };
+		A00000000000000000000120 /* XCTest.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B00000000000000000000120 /* XCTest.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D00000000000000000000010 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E00000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D00000000000000000000001;
+			remoteInfo = CDMForMac;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B00000000000000000000001 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		B00000000000000000000002 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		B00000000000000000000003 /* ApplicationCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplicationCoordinator.swift; sourceTree = "<group>"; };
+		B00000000000000000000004 /* Domain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Domain.swift; sourceTree = "<group>"; };
+		B00000000000000000000005 /* TOCParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TOCParser.swift; sourceTree = "<group>"; };
+		B00000000000000000000006 /* SystemOpticalDriveTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemOpticalDriveTransport.swift; sourceTree = "<group>"; };
+		B00000000000000000000007 /* DiscImager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscImager.swift; sourceTree = "<group>"; };
+		B00000000000000000000008 /* LogStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogStore.swift; sourceTree = "<group>"; };
+		B00000000000000000000009 /* MainWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindowController.swift; sourceTree = "<group>"; };
+		B0000000000000000000000A /* AuxiliaryWindowControllers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuxiliaryWindowControllers.swift; sourceTree = "<group>"; };
+		B0000000000000000000000B /* ProgressSheetController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressSheetController.swift; sourceTree = "<group>"; };
+		B0000000000000000000000C /* Acknowledgements.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Acknowledgements.txt; sourceTree = "<group>"; };
+		B0000000000000000000000D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B00000000000000000000040 /* ReadSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadSettings.swift; sourceTree = "<group>"; };
+		B00000000000000000000041 /* TrackExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackExtractor.swift; sourceTree = "<group>"; };
+		B00000000000000000000042 /* TOCExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TOCExporter.swift; sourceTree = "<group>"; };
+		B00000000000000000000043 /* ReadFeatureControllers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadFeatureControllers.swift; sourceTree = "<group>"; };
+		B00000000000000000000044 /* BurnDomain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BurnDomain.swift; sourceTree = "<group>"; };
+		B00000000000000000000045 /* BurnSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BurnSettings.swift; sourceTree = "<group>"; };
+		B00000000000000000000046 /* SystemDiscBurningTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemDiscBurningTransport.swift; sourceTree = "<group>"; };
+		B00000000000000000000047 /* BurnFeatureControllers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BurnFeatureControllers.swift; sourceTree = "<group>"; };
+		B00000000000000000000048 /* CDMForMac.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = CDMForMac.icns; sourceTree = "<group>"; };
+		B00000000000000000000049 /* ISOImageBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ISOImageBuilder.swift; sourceTree = "<group>"; };
+		B0000000000000000000004A /* MasteringWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MasteringWindowController.swift; sourceTree = "<group>"; };
+		B0000000000000000000004B /* DriveInspection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriveInspection.swift; sourceTree = "<group>"; };
+		B0000000000000000000004C /* DriveInfoWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriveInfoWindowController.swift; sourceTree = "<group>"; };
+		B0000000000000000000004D /* DiscMetadataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscMetadataService.swift; sourceTree = "<group>"; };
+		B0000000000000000000004E /* DiscMetadataWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscMetadataWindowController.swift; sourceTree = "<group>"; };
+		B0000000000000000000004F /* CDMIOKitCD.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = CDMIOKitCD.c; sourceTree = "<group>"; };
+		B00000000000000000000050 /* CDMIOKitCD.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CDMIOKitCD.h; sourceTree = "<group>"; };
+		B00000000000000000000051 /* CDMForMac-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "CDMForMac-Bridging-Header.h"; sourceTree = "<group>"; };
+		B00000000000000000000052 /* MMCTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MMCTransport.swift; sourceTree = "<group>"; };
+		B00000000000000000000053 /* SubQAnalysis.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubQAnalysis.swift; sourceTree = "<group>"; };
+		B00000000000000000000054 /* AdvancedDiscImager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdvancedDiscImager.swift; sourceTree = "<group>"; };
+		B00000000000000000000055 /* AudioMastering.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioMastering.swift; sourceTree = "<group>"; };
+		B00000000000000000000056 /* CDMDiscRecordingBridge.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CDMDiscRecordingBridge.m; sourceTree = "<group>"; };
+		B00000000000000000000057 /* CDMDiscRecordingBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CDMDiscRecordingBridge.h; sourceTree = "<group>"; };
+		B00000000000000000000020 /* DiscRecording.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DiscRecording.framework; path = System/Library/Frameworks/DiscRecording.framework; sourceTree = SDKROOT; };
+		B00000000000000000000021 /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = System/Library/Frameworks/IOKit.framework; sourceTree = SDKROOT; };
+		B00000000000000000000030 /* CreateImage.bmp */ = {isa = PBXFileReference; lastKnownFileType = image.bmp; path = CreateImage.bmp; sourceTree = "<group>"; };
+		B00000000000000000000031 /* WriteImage.bmp */ = {isa = PBXFileReference; lastKnownFileType = image.bmp; path = WriteImage.bmp; sourceTree = "<group>"; };
+		B00000000000000000000032 /* Duplicate.bmp */ = {isa = PBXFileReference; lastKnownFileType = image.bmp; path = Duplicate.bmp; sourceTree = "<group>"; };
+		B00000000000000000000033 /* Recognize.bmp */ = {isa = PBXFileReference; lastKnownFileType = image.bmp; path = Recognize.bmp; sourceTree = "<group>"; };
+		B00000000000000000000034 /* ReadTrack.bmp */ = {isa = PBXFileReference; lastKnownFileType = image.bmp; path = ReadTrack.bmp; sourceTree = "<group>"; };
+		B00000000000000000000035 /* Mastering.bmp */ = {isa = PBXFileReference; lastKnownFileType = image.bmp; path = Mastering.bmp; sourceTree = "<group>"; };
+		B00000000000000000000036 /* SubQ.bmp */ = {isa = PBXFileReference; lastKnownFileType = image.bmp; path = SubQ.bmp; sourceTree = "<group>"; };
+		B00000000000000000000037 /* Exit.bmp */ = {isa = PBXFileReference; lastKnownFileType = image.bmp; path = Exit.bmp; sourceTree = "<group>"; };
+		B00000000000000000000101 /* DomainAndTOCTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainAndTOCTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000102 /* DiscImagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscImagerTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000103 /* HardwareIntegrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HardwareIntegrationTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000104 /* ReadFeaturesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadFeaturesTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000105 /* BurnDomainTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BurnDomainTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000106 /* MasteringAndInspectionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MasteringAndInspectionTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000107 /* AdvancedReadTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdvancedReadTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000108 /* AdvancedBurnAndMasteringTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdvancedBurnAndMasteringTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000120 /* XCTest.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = XCTest.framework; path = System/Library/Frameworks/XCTest.framework; sourceTree = SDKROOT; };
+		B00000000000000000000201 /* CDM for Mac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "CDM for Mac.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B00000000000000000000202 /* CDMForMacTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CDMForMacTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F00000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000020 /* DiscRecording.framework in Frameworks */,
+				A00000000000000000000021 /* IOKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F00000000000000000000012 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (A00000000000000000000120 /* XCTest.framework in Frameworks */);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F00000000000000000000100 = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000101 /* CDMForMac */,
+				F00000000000000000000102 /* CDMForMacTests */,
+				F00000000000000000000105 /* Original Button Images */,
+				F00000000000000000000103 /* Frameworks */,
+				F00000000000000000000104 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F00000000000000000000101 /* CDMForMac */ = {
+			isa = PBXGroup;
+			path = CDMForMac;
+			sourceTree = "<group>";
+			children = (
+				B00000000000000000000001 /* main.swift */,
+				B00000000000000000000002 /* AppDelegate.swift */,
+				B00000000000000000000003 /* ApplicationCoordinator.swift */,
+				B00000000000000000000004 /* Domain.swift */,
+				B00000000000000000000005 /* TOCParser.swift */,
+				B00000000000000000000006 /* SystemOpticalDriveTransport.swift */,
+				B00000000000000000000007 /* DiscImager.swift */,
+				B00000000000000000000008 /* LogStore.swift */,
+				B00000000000000000000009 /* MainWindowController.swift */,
+				B0000000000000000000000A /* AuxiliaryWindowControllers.swift */,
+				B0000000000000000000000B /* ProgressSheetController.swift */,
+				B00000000000000000000040 /* ReadSettings.swift */,
+				B00000000000000000000041 /* TrackExtractor.swift */,
+				B00000000000000000000042 /* TOCExporter.swift */,
+				B00000000000000000000043 /* ReadFeatureControllers.swift */,
+				B00000000000000000000044 /* BurnDomain.swift */,
+				B00000000000000000000045 /* BurnSettings.swift */,
+				B00000000000000000000046 /* SystemDiscBurningTransport.swift */,
+				B00000000000000000000047 /* BurnFeatureControllers.swift */,
+				B00000000000000000000048 /* CDMForMac.icns */,
+				B00000000000000000000049 /* ISOImageBuilder.swift */,
+				B0000000000000000000004A /* MasteringWindowController.swift */,
+				B0000000000000000000004B /* DriveInspection.swift */,
+				B0000000000000000000004C /* DriveInfoWindowController.swift */,
+				B0000000000000000000004D /* DiscMetadataService.swift */,
+				B0000000000000000000004E /* DiscMetadataWindowController.swift */,
+				B0000000000000000000004F /* CDMIOKitCD.c */,
+				B00000000000000000000050 /* CDMIOKitCD.h */,
+				B00000000000000000000051 /* CDMForMac-Bridging-Header.h */,
+				B00000000000000000000052 /* MMCTransport.swift */,
+				B00000000000000000000053 /* SubQAnalysis.swift */,
+				B00000000000000000000054 /* AdvancedDiscImager.swift */,
+				B00000000000000000000055 /* AudioMastering.swift */,
+				B00000000000000000000056 /* CDMDiscRecordingBridge.m */,
+				B00000000000000000000057 /* CDMDiscRecordingBridge.h */,
+				B0000000000000000000000C /* Acknowledgements.txt */,
+				B0000000000000000000000D /* Info.plist */,
+			);
+		};
+		F00000000000000000000102 /* CDMForMacTests */ = {
+			isa = PBXGroup;
+			path = CDMForMacTests;
+			sourceTree = "<group>";
+			children = (
+				B00000000000000000000101 /* DomainAndTOCTests.swift */,
+				B00000000000000000000102 /* DiscImagerTests.swift */,
+				B00000000000000000000103 /* HardwareIntegrationTests.swift */,
+				B00000000000000000000104 /* ReadFeaturesTests.swift */,
+				B00000000000000000000105 /* BurnDomainTests.swift */,
+				B00000000000000000000106 /* MasteringAndInspectionTests.swift */,
+				B00000000000000000000107 /* AdvancedReadTests.swift */,
+				B00000000000000000000108 /* AdvancedBurnAndMasteringTests.swift */,
+			);
+		};
+		F00000000000000000000103 /* Frameworks */ = {
+			isa = PBXGroup;
+			name = Frameworks;
+			sourceTree = "<group>";
+			children = (
+				B00000000000000000000020 /* DiscRecording.framework */,
+				B00000000000000000000021 /* IOKit.framework */,
+				B00000000000000000000120 /* XCTest.framework */,
+			);
+		};
+		F00000000000000000000104 /* Products */ = {
+			isa = PBXGroup;
+			name = Products;
+			sourceTree = "<group>";
+			children = (
+				B00000000000000000000201 /* CDM for Mac.app */,
+				B00000000000000000000202 /* CDMForMacTests.xctest */,
+			);
+		};
+		F00000000000000000000105 /* Original Button Images */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000030 /* CreateImage.bmp */,
+				B00000000000000000000031 /* WriteImage.bmp */,
+				B00000000000000000000032 /* Duplicate.bmp */,
+				B00000000000000000000033 /* Recognize.bmp */,
+				B00000000000000000000034 /* ReadTrack.bmp */,
+				B00000000000000000000035 /* Mastering.bmp */,
+				B00000000000000000000036 /* SubQ.bmp */,
+				B00000000000000000000037 /* Exit.bmp */,
+			);
+			name = "Original Button Images";
+			path = Reference/cdm270-src/res;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D00000000000000000000001 /* CDMForMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C00000000000000000001001 /* Build configuration list for PBXNativeTarget "CDMForMac" */;
+			buildPhases = (
+				F00000000000000000000001 /* Sources */,
+				F00000000000000000000002 /* Frameworks */,
+				F00000000000000000000003 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = CDMForMac;
+			productName = "CDM for Mac";
+			productReference = B00000000000000000000201 /* CDM for Mac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D00000000000000000000002 /* CDMForMacTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C00000000000000000001002 /* Build configuration list for PBXNativeTarget "CDMForMacTests" */;
+			buildPhases = (
+				F00000000000000000000011 /* Sources */,
+				F00000000000000000000012 /* Frameworks */,
+				F00000000000000000000013 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = (D00000000000000000000011 /* PBXTargetDependency */);
+			name = CDMForMacTests;
+			productName = CDMForMacTests;
+			productReference = B00000000000000000000202 /* CDMForMacTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					D00000000000000000000001 = {CreatedOnToolsVersion = 26.3; };
+					D00000000000000000000002 = {CreatedOnToolsVersion = 26.3; TestTargetID = D00000000000000000000001; };
+				};
+			};
+			buildConfigurationList = C00000000000000000001000 /* Build configuration list for PBXProject "CDMForMac" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ja;
+			hasScannedForEncodings = 0;
+			knownRegions = (ja, Base);
+			mainGroup = F00000000000000000000100;
+			productRefGroup = F00000000000000000000104 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (D00000000000000000000001 /* CDMForMac */, D00000000000000000000002 /* CDMForMacTests */);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F00000000000000000000003 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A0000000000000000000000C /* Acknowledgements.txt in Resources */, A0000000000000000000000D /* CreateImage.bmp in Resources */, A0000000000000000000000E /* WriteImage.bmp in Resources */, A0000000000000000000000F /* Duplicate.bmp in Resources */, A00000000000000000000010 /* Recognize.bmp in Resources */, A00000000000000000000011 /* ReadTrack.bmp in Resources */, A00000000000000000000012 /* Mastering.bmp in Resources */, A00000000000000000000013 /* SubQ.bmp in Resources */, A00000000000000000000014 /* Exit.bmp in Resources */, A00000000000000000000048 /* CDMForMac.icns in Resources */); runOnlyForDeploymentPostprocessing = 0; };
+		F00000000000000000000013 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F00000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000001 /* main.swift in Sources */,
+				A00000000000000000000002 /* AppDelegate.swift in Sources */,
+				A00000000000000000000003 /* ApplicationCoordinator.swift in Sources */,
+				A00000000000000000000004 /* Domain.swift in Sources */,
+				A00000000000000000000005 /* TOCParser.swift in Sources */,
+				A00000000000000000000006 /* SystemOpticalDriveTransport.swift in Sources */,
+				A00000000000000000000007 /* DiscImager.swift in Sources */,
+				A00000000000000000000008 /* LogStore.swift in Sources */,
+				A00000000000000000000009 /* MainWindowController.swift in Sources */,
+				A0000000000000000000000A /* AuxiliaryWindowControllers.swift in Sources */,
+				A0000000000000000000000B /* ProgressSheetController.swift in Sources */,
+				A00000000000000000000040 /* ReadSettings.swift in Sources */,
+				A00000000000000000000041 /* TrackExtractor.swift in Sources */,
+				A00000000000000000000042 /* TOCExporter.swift in Sources */,
+				A00000000000000000000043 /* ReadFeatureControllers.swift in Sources */,
+				A00000000000000000000044 /* BurnDomain.swift in Sources */,
+				A00000000000000000000045 /* BurnSettings.swift in Sources */,
+				A00000000000000000000046 /* SystemDiscBurningTransport.swift in Sources */,
+				A00000000000000000000047 /* BurnFeatureControllers.swift in Sources */,
+				A00000000000000000000049 /* ISOImageBuilder.swift in Sources */,
+				A0000000000000000000004A /* MasteringWindowController.swift in Sources */,
+				A0000000000000000000004B /* DriveInspection.swift in Sources */,
+				A0000000000000000000004C /* DriveInfoWindowController.swift in Sources */,
+				A0000000000000000000004D /* DiscMetadataService.swift in Sources */,
+				A0000000000000000000004E /* DiscMetadataWindowController.swift in Sources */,
+				A0000000000000000000004F /* CDMIOKitCD.c in Sources */,
+				A00000000000000000000052 /* MMCTransport.swift in Sources */,
+				A00000000000000000000053 /* SubQAnalysis.swift in Sources */,
+				A00000000000000000000054 /* AdvancedDiscImager.swift in Sources */,
+				A00000000000000000000055 /* AudioMastering.swift in Sources */,
+				A00000000000000000000056 /* CDMDiscRecordingBridge.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F00000000000000000000011 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000101 /* DomainAndTOCTests.swift in Sources */, A00000000000000000000102 /* DiscImagerTests.swift in Sources */, A00000000000000000000103 /* HardwareIntegrationTests.swift in Sources */, A00000000000000000000104 /* ReadFeaturesTests.swift in Sources */, A00000000000000000000105 /* BurnDomainTests.swift in Sources */, A00000000000000000000106 /* MasteringAndInspectionTests.swift in Sources */, A00000000000000000000107 /* AdvancedReadTests.swift in Sources */, A00000000000000000000108 /* AdvancedBurnAndMasteringTests.swift in Sources */); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D00000000000000000000011 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = D00000000000000000000001 /* CDMForMac */; targetProxy = D00000000000000000000010 /* PBXContainerItemProxy */; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		C00000000000000000000001 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; ARCHS = "$(ARCHS_STANDARD)"; CLANG_ENABLE_MODULES = YES; COPY_PHASE_STRIP = NO; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; GCC_C_LANGUAGE_STANDARD = gnu17; MACOSX_DEPLOYMENT_TARGET = 13.0; ONLY_ACTIVE_ARCH = YES; SDKROOT = macosx; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; SWIFT_VERSION = 6.0; }; name = Debug; };
+		C00000000000000000000002 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; ARCHS = "$(ARCHS_STANDARD)"; CLANG_ENABLE_MODULES = YES; COPY_PHASE_STRIP = YES; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; GCC_C_LANGUAGE_STANDARD = gnu17; MACOSX_DEPLOYMENT_TARGET = 13.0; ONLY_ACTIVE_ARCH = NO; SDKROOT = macosx; SWIFT_COMPILATION_MODE = wholemodule; SWIFT_OPTIMIZATION_LEVEL = "-O"; SWIFT_VERSION = 6.0; }; name = Release; };
+		C00000000000000000000101 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_OBJC_ARC = YES; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = Manual; COMBINE_HIDPI_IMAGES = YES; CURRENT_PROJECT_VERSION = 10; ENABLE_APP_SANDBOX = NO; ENABLE_HARDENED_RUNTIME = NO; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = CDMForMac/Info.plist; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks"; MARKETING_VERSION = 0.6.0; PRODUCT_BUNDLE_IDENTIFIER = com.oreoreapps.CDMForMac; PRODUCT_MODULE_NAME = CDMForMac; PRODUCT_NAME = "CDM for Mac"; SWIFT_OBJC_BRIDGING_HEADER = "CDMForMac/CDMForMac-Bridging-Header.h"; }; name = Debug; };
+		C00000000000000000000102 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_OBJC_ARC = YES; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = Manual; COMBINE_HIDPI_IMAGES = YES; CURRENT_PROJECT_VERSION = 10; ENABLE_APP_SANDBOX = NO; ENABLE_HARDENED_RUNTIME = NO; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = CDMForMac/Info.plist; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks"; MARKETING_VERSION = 0.6.0; PRODUCT_BUNDLE_IDENTIFIER = com.oreoreapps.CDMForMac; PRODUCT_MODULE_NAME = CDMForMac; PRODUCT_NAME = "CDM for Mac"; SWIFT_OBJC_BRIDGING_HEADER = "CDMForMac/CDMForMac-Bridging-Header.h"; }; name = Release; };
+		C00000000000000000000201 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = Manual; GENERATE_INFOPLIST_FILE = YES; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @loader_path/../Frameworks @executable_path/../Frameworks"; PRODUCT_BUNDLE_IDENTIFIER = com.oreoreapps.CDMForMacTests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = NO; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CDM for Mac.app/Contents/MacOS/CDM for Mac"; }; name = Debug; };
+		C00000000000000000000202 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = Manual; GENERATE_INFOPLIST_FILE = YES; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @loader_path/../Frameworks @executable_path/../Frameworks"; PRODUCT_BUNDLE_IDENTIFIER = com.oreoreapps.CDMForMacTests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = NO; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CDM for Mac.app/Contents/MacOS/CDM for Mac"; }; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C00000000000000000001000 /* Build configuration list for PBXProject "CDMForMac" */ = {isa = XCConfigurationList; buildConfigurations = (C00000000000000000000001 /* Debug */, C00000000000000000000002 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		C00000000000000000001001 /* Build configuration list for PBXNativeTarget "CDMForMac" */ = {isa = XCConfigurationList; buildConfigurations = (C00000000000000000000101 /* Debug */, C00000000000000000000102 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		C00000000000000000001002 /* Build configuration list for PBXNativeTarget "CDMForMacTests" */ = {isa = XCConfigurationList; buildConfigurations = (C00000000000000000000201 /* Debug */, C00000000000000000000202 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = E00000000000000000000001 /* Project object */;
+}

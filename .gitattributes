@@ -1,0 +1,20 @@
+* text=auto
+
+*.swift text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+*.m text eol=lf
+*.md text eol=lf
+*.sh text eol=lf
+*.plist text eol=lf
+*.pbxproj text eol=lf
+*.xcscheme text eol=lf
+
+# The Windows reference tree contains CP932/Shift_JIS and CRLF files.
+# Preserve every byte instead of allowing Git to normalize line endings.
+Reference/cdm270-src/** -text
+
+*.bmp binary
+*.ico binary
+*.icns binary
+
